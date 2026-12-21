@@ -62,13 +62,13 @@
         <spring-cloud.version>2025.0.1</spring-cloud.version>
 
         <!-- Centralized versions for previously hardcoded dependency/plugin versions -->
-        <postgresql.version>42.7.7</postgresql.version>
+        <postgresql.version>42.7.12</postgresql.version>
         <google.gson.version>2.13.2</google.gson.version>
         <mapstruct.version>1.6.3</mapstruct.version>
         <jwt.version>0.12.3</jwt.version>
         <snakeyaml.version>2.5</snakeyaml.version>
-        <org.json.version>20250517</org.json.version>
-        <plexus.utils.version>4.0.2</plexus.utils.version>
+        <org.json.version>20260719</org.json.version>
+        <plexus.utils.version>4.0.3</plexus.utils.version>
         <rewrite.plugin.version>5.42.0</rewrite.plugin.version>
         <rewrite.recipe.version>5.21.0</rewrite.recipe.version>
         <asm.version>9.7</asm.version>
